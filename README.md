@@ -9,16 +9,16 @@ I'm **Jan Handlík**, a web developer with about 3 years of front-end experience
 
 ## 📚 Projects
 #Portfolipo:  
-**my portfolio** link: **[janhandlik.cz] (https://janhandlik.cz)** , code : **[github/handlon/portfolio](https://github.com/handlon/PortfolioPage)**
+**my portfolio** link: **[janhandlik.cz](https://janhandlik.cz)** , code : **[github/handlon/portfolio](https://github.com/handlon/PortfolioPage)**
 
 #Lenka Handlik's page:  
-**page for my finance freelancer mom** link: **[placeholder address for now] (https://mamka-page.vercel.app/)** , code : **[github/handlon/mamka_page](https://github.com/handlon/mamka_page)**
+**page for my finance freelancer mom** link: **[placeholder address for now](https://mamka-page.vercel.app/)** , code : **[github/handlon/mamka_page](https://github.com/handlon/mamka_page)**
 
 #Pavel Handlik's page:  
-**page for my dad (musician)** link: **[pavelhandlik.cz] (https://pavelhandlik.cz)** , code : **[github/handlon/tatapage](https://github.com/handlon/tatapage)**
+**page for my dad (musician)** link: **[pavelhandlik.cz](https://pavelhandlik.cz)** , code : **[github/handlon/tatapage](https://github.com/handlon/tatapage)**
 
 #Young Soarks:  
-**page for my band** link: **[hosting in progress] ()** , code : **[github/handlon/sparks_page](https://github.com/handlon/sparks-page)**
+**page for my band** link: **[hosting in progress]()** , code : **[github/handlon/sparks_page](https://github.com/handlon/sparks-page)**
 
 
 ## 🎓 Education
