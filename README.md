@@ -1,19 +1,25 @@
-# Hi There! 👨‍💻
+# Hey! 👨‍💻
 
-I'm **Jan Handlík**, a web developer with ~3 years of front-end experience — also a musician in two bands 🎵
-- Focused on **clean code, sharp interfaces, and scalable web solutions**
-- Building web apps in **React** and mobile apps in **React Native**
+I'm **Jan Handlík**, a web developer with about 3 years of front-end experience — also a musician in two bands 🎵
+- Focused on **clean code and nice animated interfaces**
+- Building web apps in **React**
 - Currently studying **Robotics** at the Technical University of Liberec (TUL)
 
-### 🌐 Check out my portfolio → **[janhandlik.cz](https://janhandlik.cz/)**
+### 🌐 Check out my portfolio: **[janhandlik.cz](https://janhandlik.cz/)**
 
 ## 📚 Projects
-| Repository                                                                    | Link                                                            | Description                                                                                          |
-| ----------------------------------------------------------------------------- | -------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- |
-| [Portfolio](https://github.com/handlon/PortfolioPage)                         | [Website](https://janhandlik.cz/)                              | Two-sided portfolio — one identity, two visual worlds. GSAP transitions, canvas particle field & a hand-rolled design system |
-| [Young Sparks](https://github.com/handlon/sparks-page)                        | [Website](https://sparks-page.vercel.app/)                     | Website for my band, with a custom audio player and tour dates                                       |
-| [Pavel Handlík's Website](https://github.com/handlon/tatapage)                | [Website](https://pavelhandlik.cz/)                            | Presentational website for my father (musician)                                                      |
-| [Lenka Handlíková's Website](https://github.com/handlon/mamka_page)           | (Hosting in progress)                                          | Responsive site for my mother (finance freelancer) with Calendly booking                            |
+#Portfolipo:  
+**my portfolio** link: **[janhandlik.cz] (https://janhandlik.cz)** , code : **[github/handlon/portfolio](https://github.com/handlon/PortfolioPage)**
+
+#Lenka Handlik's page:  
+**page for my finance freelancer mom** link: **[placeholder address for now] (https://mamka-page.vercel.app/)** , code : **[github/handlon/mamka_page](https://github.com/handlon/mamka_page)**
+
+#Pavel Handlik's page:  
+**page for my dad (musician)** link: **[pavelhandlik.cz] (https://pavelhandlik.cz)** , code : **[github/handlon/tatapage](https://github.com/handlon/tatapage)**
+
+#Young Soarks:  
+**page for my band** link: **[hosting in progress] ()** , code : **[github/handlon/sparks_page](https://github.com/handlon/sparks-page)**
+
 
 ## 🎓 Education
 - **Technical University of Liberec (TUL)** — Robotics *(up next)*
@@ -21,7 +27,6 @@ I'm **Jan Handlík**, a web developer with ~3 years of front-end experience — 
 
 ## 🛠 Technologies I Use
 ![](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![](https://img.shields.io/badge/React_Native-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
